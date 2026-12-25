@@ -19,6 +19,7 @@ python3 -m http.server 8000
 ## 文章目录
 
 <!-- articles:start -->
+- [AI 新闻每日摘要 · 2026-12-24](https://github.com/mechatxx/mechatxx.github.io/issues/43)
 - [AI 新闻每日摘要 · 2026-12-23](https://github.com/mechatxx/mechatxx.github.io/issues/42)
 - [AI 新闻每日摘要 · 2026-12-22](https://github.com/mechatxx/mechatxx.github.io/issues/41)
 - [AI 新闻每日摘要 · 2026-12-21](https://github.com/mechatxx/mechatxx.github.io/issues/40)
